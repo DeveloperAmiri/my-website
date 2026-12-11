@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 1000 1000">
+  <defs>
+    <pattern id="dots" patternUnits="userSpaceOnUse" width="22" height="22">
+      <circle cx="5" cy="5" r="1.9" fill="#99968f"/>
+    </pattern>
+    <path id="cross" d="M-13 0h26M0-13v26" stroke-width="2.4"/>
+  </defs>
+  <g stroke="#726e64">
+    <circle cx="500" cy="530" r="445" stroke-width="1.3" opacity=".67"/>
+    <circle cx="500" cy="530" r="466" stroke-dasharray="2 10" stroke-width="1.6" opacity=".69"/>
+  </g>
+  <g fill="url(#dots)">
+    <path opacity=".64" d="M810 130h162v142H810z"/>
+    <path opacity=".56" d="M0 638h124v170H0z"/>
+  </g>
+  <use href="#cross" stroke="#c9c3b7" x="118" y="209"/>
+  <use href="#cross" stroke="#e8512c" x="945" y="524"/>
+  <use href="#cross" stroke="#e8512c" x="83" y="675"/>
+</svg>
